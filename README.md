@@ -1,4 +1,5 @@
-# 👟 Nike Sales Analysis - Power BI 📊
+![Nike Logo](https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg)
+# 💹 Nike Sales Analysis | Power BI Dashboards & Insights 📊🏷️
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Report-green?style=flat-square&logo=microsoft-power-bi&logoColor=white) 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?style=flat-square&logo=python&logoColor=white) 
